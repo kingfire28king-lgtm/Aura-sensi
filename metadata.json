@@ -1,0 +1,6 @@
+{
+  "name": "AURA SENSI",
+  "description": "Free Fire and Free Fire MAX device sensitivity lab and starting profile generator with browser diagnostics and saved profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
